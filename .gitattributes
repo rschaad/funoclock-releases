@@ -1,0 +1,3 @@
+# Les horloges vérifient ces fichiers octet par octet : git ne doit jamais les convertir
+*.manifest -text
+*.bin binary
